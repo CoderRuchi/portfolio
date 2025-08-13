@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Ruchika's Developer Portfolio - Web Developer specializing in modern JavaScript frameworks">
+  <meta name="keywords" content="web developer, portfolio, JavaScript, React, frontend">
+  <title>Ruchika | Full Stack Developer</title>
+  <!-- Preload critical resources -->
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="preload" href="js/script.js" as="script">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate icon" href="assets/favicon.ico">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Devicon Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap"
+    rel="stylesheet">
+  <!-- Boxicons for icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!--  for Lottie -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <!--devicons for devicon-django-plain -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.15.1/devicon.min.css">
+  <!-- awesome font icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Preload critical resources -->
+  <link rel="preload" href="css/style.css" as="style">
+  <link rel="preload" href="js/script.js" as="script">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap" as="font"
+    crossorigin>
+
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<script>
+
+  document.getElementById('download-resume').addEventListener('click', function (e) {
+    e.preventDefault();
+    window.open('resume.html?download=true', '_blank');
+  });
+
+  // Initialize AOS animation library
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true,
+    mirror: false
+  });
+</script>
+
+<body>
+  <!-- Lightbox Modal -->
+  <div class="certificate-lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <!-- <div class="certificate-caption"></div> -->
+  </div>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="project-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div id="modalProjectContent"></div>
+    </div>
+  </div>
+
+  <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+  <!-- Blurry Gradient Backgrounds -->
+  <div class="blobs-container">
+    <div class="blob purple delay-1"></div>
+    <div class="blob blue delay-2"></div>
+    <div class="blob pink"></div>
+  </div>
+
+  <!-- Loader Section -->
+  <div id="loader">
+    <!-- <div id="particles-js"></div> -->
+    <div class="icons">
+      <i class='bx bx-code-alt'></i>
+      <i class='bx bx-user'></i>
+      <i class='bx bx-laptop'></i>
+    </div>
+
+    <h1 id="loader-heading">
+      <span>W</span><span>e</span><span>l</span><span>c</span><span>o</span><span>m</span><span>e</span>
+      <span> </span><span>T</span><span>o</span>
+      <span> </span><span>M</span><span>y</span>
+      <br>
+      <span class="highlight">Portfolio Website</span>
+    </h1>
+    <!-- Website URL -->
+    <div class="website-link">
+      <i class='bx bx-globe'></i>
+      <div class="url-text">https://coderruchi.github.io</div>
+    </div>
+  </div>
+
+
+
+  <!-- Loading Animation
+  <div class="loader">
+    <div class="loader-code">
+      <span class="loader-keyword">const</span> <span class="loader-var">ruchika</span> = <span class="loader-brace">{</span>
+      <div class="loader-line">skills: [<span class="loader-string">"JavaScript"</span>, <span class="loader-string">"React"</span>, <span class="loader-string">"Node.js"</span>],</div>
+      <div class="loader-line">passion: <span class="loader-string">"Building amazing web experiences"</span></div>
+      <span class="loader-brace">}</span>;
+    </div>
+  </div> -->
+
+  <div id="main-content" class="hidden">
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo" aria-label="Home">Ruchi</a>
+        <div class="menu-toggle" id="mobile-menu" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <!-- <li><a href="#projects" class="nav-link">Projects</a></li> -->
+          <!-- <li><a href="#certificates" class="nav-link">Certificates</a></li> -->
+          <!-- <li><a href="#testimonials" class="nav-link">Testimonials</a></li> -->
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <a id="theme-toggle" aria-label="Toggle theme">
+              <i class="fas fa-moon"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="home" class="hero">
+      <section class="content">
+        <div class="container hero-flex">
+          <div class="hero-left">
+            <button class="badge">✨ Ready to Innovate</button>
+            <h1>Hi, I'm <span class="highlight typed"></span></h1>
+            <p class="subtitle">Crafting exceptional digital experiences with
+              code & creativity</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Javascript</span>
+              <span>Node.js</span>
+              <span>Tailwind</span>
+            </div>
+            <div class="buttons">
+              <a href="#projects" class="primary-btn">Projects <i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a href="#contact" class="secondary-btn">Contact <i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="socials">
+              <a href="https://github.com/CoderRuchi"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="profile-visual">
+              <!-- Lottie Animation Container -->
+              <div class="lottie-container">
+                <dotlottie-wc src="https://lottie.host/b88e02c9-b387-46e7-83ee-12442a7b40e6/kj25Ipar2A.lottie"
+                  style="width: 400px;height: 400px" speed="2.3" autoplay loop></dotlottie-wc>
+              </div>
+            </div>
+      </section>
+    </main>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">About Me</h2>
+        <p class="tagline">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="#b467f3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-sparkles w-5 h-5 text-purple-400 inline-block align-middle mr-2">
+            <path
+              d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+            </path>
+            <path d="M20 3v4"></path>
+            <path d="M22 5h-4"></path>
+            <path d="M4 17v2"></path>
+            <path d="M5 18H3"></path>
+          </svg> Transforming ideas into digital experiences
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="#b467f3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-sparkles w-5 h-5 text-purple-400 inline-block align-middle ml-2">
+            <path
+              d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z">
+            </path>
+            <path d="M20 3v4"></path>
+            <path d="M22 5h-4"></path>
+            <path d="M4 17v2"></path>
+            <path d="M5 18H3"></path>
+          </svg>
+        </p>
+        <div class="about-content">
+          <div class="about-img" data-aos="fade-right">
+            <div class="img-container">
+              <img src="assets/images/anime.jpg" alt="Ruchika's Profile Photo" loading="lazy">
+            </div>
+          </div>
+
+          <div class="about-text" data-aos="fade-left">
+            <h3 class="greeting">Hello, I'm</h3>
+            <h1 class="name">Ruchika Deepak Vyavahare</h1>
+            <p class="description">Full-Stack Developer specializing in Python, Django, and modern web architectures. I
+              engineer robust, scalable solutions like the institutional Exam Management System currently in production.
+              Passionate about writing clean, maintainable code and solving complex problems through technical
+              innovation.</p>
+            <div class="quote-box">
+              <i class="fas fa-quote-left" style="margin-bottom: auto;"></i>
+              "Leveraging AI as a professional tool, not a replacement."
+            </div>
+
+            <div class="resume-actions">
+              <a href="#" id="download-resume" class="btn btn-primary">
+                <i class="fas fa-file-alt"></i> Download Resume
+              </a>
+              <a href="resume.html" target="_blank" class="btn btn-outline">
+                <i class="fas fa-code"></i> Preview Resume
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Add this right after your About section -->
+    <section id="stats" class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card" data-aos="fade-up">
+            <div class="icon-circle">
+              <span>&lt;&gt;</span>
+            </div>
+            <div class="stat-number">3</div>
+            <div class="stat-title">TOTAL PROJECTS</div>
+            <div class="stat-description">Innovative web solutions crafted</div>
+          </div>
+          <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon-circle">
+              <span>
+                <i class="fas fa-award"></i> <!-- Award badge -->
+              </span>
+            </div>
+            <div class="stat-number">5</div>
+            <div class="stat-title">CERTIFICATES</div>
+            <div class="stat-description">Professional skills validated</div>
+          </div>
+          <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-circle">
+              <span><i class="fas fa-globe"></i></span>
+            </div>
+            <div class="stat-number">3</div>
+            <div class="stat-title">YEARS OF EXPERIENCE</div>
+            <div class="stat-description">Continuous learning journey</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Add this inside your main content section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2 class="section-title">Portfolio Showcase</h2><br>
+        <p class="tagline" style="color: white !important;">Explore my journey through projects, certifications, and
+          technical expertise. Each section represents a milestone in my continuous learning path.</p>
+
+
+        <!-- Portfolio Navigation Tabs -->
+        <div class="portfolio-tabs">
+          <button class="tab-btn active" data-tab="projects"><i class='bx bx-code'></i>Projects</button>
+          <button class="tab-btn" data-tab="certificates"><i class='fas fa-award'></i>Certificates</button>
+          <button class="tab-btn" data-tab="tech-stack"><i class='bx bx-cog'></i>Tech Stack</button>
+        </div>
+
+        <!-- Projects Tab Content -->
+        <div id="projects" class="tab-content active">
+          <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+              <div class="project-img-container">
+                <img src="assets/images/exam-system.png" alt="Automate Solver Project" class="portfolio-img">
+              </div>
+              <div class="project-card-header">
+                <h3>Online Examination System</h3>
+              </div>
+              <div class="project-card-body">
+                <p>Secure platform for creating and taking exams with auto-grading and analytics...</p>
+              </div>
+              <div class="project-card-footer">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Automation</span>
+                <a href="#onlineexam" class="portfolio-link">Details →</a>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+              <div class="project-img-container">
+                <img src="assets/images/freelance.jpg" alt="Freelancer Project" class="portfolio-img">
+              </div>
+              <div class="project-card-header">
+                <h3>Freelancify</h3>
+              </div>
+              <div class="project-card-body">
+                <p>Marketplace for freelancers and clients with profiles, job postings, and chat...</p>
+              </div>
+              <div class="project-card-footer">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Discord API</span>
+                <a href="#freelancify" class="portfolio-link">Details →</a>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+              <div class="project-img-container">
+                <img src="assets/images/ecom.png" alt="expence Tracker Project" class="portfolio-img">
+              </div>
+              <div class="project-card-header">
+                <h3>Expense Tracker</h3>
+              </div>
+              <div class="project-card-body">
+                <p>Personal finance app for tracking spending and visualizing budgets...</p>
+              </div>
+              <div class="project-card-footer">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Discord API</span>
+                <a href="#" class="portfolio-link">Details →</a>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+              <div class="project-img-container">
+                <img src="assets/images/ecom.png" alt="expence Tracker Project" class="portfolio-img">
+              </div>
+              <div class="project-card-header">
+                <h3>Expense Tracker</h3>
+              </div>
+              <div class="project-card-body">
+                <p>Personal finance app for tracking spending and visualizing budgets...</p>
+              </div>
+              <div class="project-card-footer">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Discord API</span>
+                <a href="#onlineexam" class="portfolio-link">Details →</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Certificates Tab Content -->
+
+        <div id="certificates" class="tab-content">
+          <div class="certificates-grid">
+            <!-- Certificate 1 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/images/cyber-certi.jpg" alt="Full Stack Developer Certificate" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 2 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/react.jpg" alt="React Developer Certificate" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/aws.jpg" alt="AWS Certified Developer" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/aws.jpg" alt="AWS Certified Developer" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/aws.jpg" alt="AWS Certified Developer" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/aws.jpg" alt="AWS Certified Developer" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-item">
+              <div class="certificate-img-container">
+                <img src="assets/certificates/aws.jpg" alt="AWS Certified Developer" loading="lazy">
+                <div class="certificate-overlay">
+                  <button class="view-certificate-btn"><i class="fas fa-expand"></i><br>View Certificate</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+
+        <!-- Lightbox Modal
+<div class="certificate-lightbox">
+  <span class="close-lightbox">&times;</span>
+  <img class="lightbox-content" id="lightbox-img">
+  <div class="certificate-caption"></div>
+</div> -->
+
+        <!-- Tech Stack Tab Content -->
+        <div id="tech-stack" class="tab-content">
+          <div class="skills-grid">
+            <!-- Tech stack items would go here -->
+            <div class="skill-card">
+              <i class="devicon-python-plain colored skill-icon"></i>
+              <h4>Python</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-django-plain colored skill-icon"></i>
+              <h4>Django</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-html5-plain colored skill-icon"></i>
+              <h4>HTML</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-css3-plain colored skill-icon"></i>
+              <h4>CSS</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-docker-plain colored skill-icon"></i>
+              <h4>Docker</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-php-plain colored skill-icon"></i>
+              <h4>PHP</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-java-plain colored skill-icon"></i>
+              <h4>Java</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-c-plain colored skill-icon"></i>
+              <h4>C</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-tailwindcss-plain colored skill-icon"></i>
+              <h4>Tailwind CSS</h4>
+            </div>
+            <div class="skill-card">
+              <i class="devicon-bootstrap-plain colored skill-icon"></i>
+              <h4>BootStrap</h4>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- See More / See Less Button -->
+      <div class="toggle-btn-container">
+        <button id="toggleViewBtn">
+          See More <i class="fas fa-chevron-down"></i>
+        </button>
+      </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info" data-aos="fade-right">
+            <h3>Let's Collaborate</h3>
+            <p>Available for freelance projects or full-time opportunities. Drop me a message to discuss your ideas!</p>
+            <div class="contact-details">
+              <div class="detail-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Location</h4>
+                  <p>Nashik,Maharashtra,India</p>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p>ruchikavyavahare05@gmail.com</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-social">
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://github.com/CoderRuchi" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <form id="contact-form" class="contact-form" data-aos="fade-left">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <label for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder=" " required>
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" placeholder=" " rows="5" required></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span class="btn-text">Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-bottom">
+          <p>© <span id="year"></span> Ruchika. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+  </div>
+
+
+
+
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/particles.min.js"></script>
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ruchika Vyavahare's Professional Resume - Full Stack Developer">
+    <title>Ruchika Vyavahare | Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+                background: #fff;
+            }
+            .resume-container {
+                max-width: 8.5in;
+                padding: 0.5in;
+                box-shadow: none;
+            }
+            .no-print {
+                display: none;
+            }
+            .sidebar {
+                background: #fff;
+                color: #000;
+                border-right: none;
+            }
+            .shadow {
+                box-shadow: none !important;
+            }
+            a {
+                text-decoration: none;
+                color: #000;
+            }
+            .section-title::after {
+                background: #1d4ed8;
+            }
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: #1d4ed8;
+            margin: 0.5rem 0;
+        }
+        .skill-item:hover,
+        .project-item:hover {
+            transform: translateX(5px);
+        }
+        .profile-img {
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+    <div class="resume-container mx-auto max-w-5xl p-6 bg-white shadow-lg rounded-lg my-8">
+        <header class="mb-6 text-center md:text-left">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-4">
+                <img src="assets/images/profile.jpg" alt="Ruchika Vyavahare's Profile Photo" class="profile-img w-24 h-24 rounded-full border-4 border-blue-600">
+                <div>
+                    <h1 class="text-3xl font-bold text-blue-600">Ruchika Vyavahare</h1>
+                    <p class="text-lg text-gray-500">Full Stack Developer | AI & Data Science Enthusiast</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="flex flex-col md:flex-row gap-6">
+            <aside class="sidebar md:w-1/3 bg-gray-50 p-6 rounded-lg">
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Contact</h2>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-blue-600"></i>
+                            <span>+91 1234567890</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-blue-600"></i>
+                            <a href="mailto:ruchikavyavahare05@gmail.com" class="hover:text-blue-500">ruchikavyavahare05@gmail.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-blue-600"></i>
+                            <span>Nashik, Maharashtra, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-github mr-2 text-blue-600"></i>
+                            <a href="https://github.com/Coderruchi" class="hover:text-blue-500">github.com/Coderruchi</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-linkedin mr-2 text-blue-600"></i>
+                            <a href="https://linkedin.com/in/ruchika-vyavahare" class="hover:text-blue-500">linkedin.com/in/ruchika-vyavahare</a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Education</h2>
+                    <div class="space-y-3 text-sm text-gray-600">
+                        <div> <p class="font-medium">Diploma in Information Technology</p>
+                            <p>Government Polytechnic, Nashik</p>
+                            <p class="text-gray-500">2022 – 2025</p>
+                        </div>
+                        <div>
+                           <p class="font-medium">B.Tech in Artificial Intelligence and Data Science</p>
+                            <p>Vishwakarma Institute of Technology, Pune</p>
+                            <p class="text-gray-500">2025 – Present (2nd Year)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Hobbies</h2>
+                    <p class="text-sm text-gray-600">Coding, Editing, Playing chess</p>
+                </section>
+            </aside>
+
+            <main class="md:w-2/3">
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Professional Summary</h2>
+                    <p class="text-sm text-gray-600">Dedicated Full Stack Developer with experience in building efficient web applications using Django, React, and MySQL. Passionate about leveraging AI and data science to create innovative solutions. Committed to delivering high-quality, user-focused projects.</p>
+                </section>
+
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Projects</h2>
+                    <div class="space-y-4 text-sm">
+                        <article class="project-item transition-transform">
+                            <h3 class="font-medium text-gray-800">Online Examination System</h3>
+                            <p class="text-gray-500">Group Project – Government Polytechnic, Nashik | 2024</p>
+                            <ul class="list-disc pl-5 text-gray-600">
+                                <li>Developed a real-time examination platform with an admin dashboard and student portal.</li>
+                                <li>Built using Django for backend, MySQL for database, and HTML/CSS for frontend.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="mb-6">
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Skills</h2>
+                    <ul class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> HTML, CSS, JavaScript
+                        </li>
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> Python, Django
+                        </li>
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> React
+                        </li>
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> MySQL
+                        </li>
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> AWS
+                        </li>
+                        <li class="skill-item flex items-center transition-transform">
+                            <i class="fas fa-check-circle mr-2 text-blue-600"></i> Git, GitHub
+                        </li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-semibold text-blue-600 section-title">Achievements</h2>
+                    <ul class="list-disc pl-5 text-sm text-gray-600">
+                        <li>Developed Online Examination System as a group project at Government Polytechnic, Nashik (2024).</li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+
+        <div class="text-center mt-6 no-print">
+            <button class="inline-flex items-center px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition" onclick="generatePDF()">
+                <i class="fas fa-download mr-2"></i> Download PDF
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script>
+        function generatePDF() {
+            const element = document.querySelector('.resume-container');
+            const opt = {
+                margin: [10, 10, 10, 10],
+                filename: 'Coderruchi-Resume.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, letterRendering: true, useCORS: true },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compressPDF: true }
+            };
+            html2pdf()
+                .set(opt)
+                .from(element)
+                .save();
+        }
+    </script>
+</body>
+</html>
